@@ -26,22 +26,35 @@ public class ChiseledRecipeProvider extends RecipeProvider implements ICondition
         stonecuttingRecipes(recipeOutput, Items.STONE_BRICKS, ChiseledBlocks.POLISHED_STONE);
         brickRecipes(recipeOutput, ChiseledBlocks.STONE_TILES, Items.STONE_BRICKS, Items.STONE, ChiseledBlocks.POLISHED_STONE, Items.STONE_BRICKS);
         brickRecipes(recipeOutput, ChiseledBlocks.POLISHED_GRANITE_BRICKS, Items.POLISHED_GRANITE, Items.GRANITE, Items.POLISHED_GRANITE);
+        //polished andesite
+        wallRecipes(recipeOutput, ChiseledBlocks.POLISHED_ANDESITE_WALL, Blocks.POLISHED_ANDESITE, Items.ANDESITE, Items.POLISHED_ANDESITE);
+        brickRecipes(recipeOutput, ChiseledBlocks.POLISHED_ANDESITE_BRICKS, Items.POLISHED_ANDESITE, Items.ANDESITE, Items.POLISHED_ANDESITE);
+        brickRecipes(recipeOutput, ChiseledBlocks.POLISHED_ANDESITE_TILES, ChiseledBlocks.POLISHED_ANDESITE_BRICKS, Items.ANDESITE, Items.POLISHED_ANDESITE, ChiseledBlocks.POLISHED_ANDESITE_BRICKS);
         //cut bricks
         cutBricksRecipes(recipeOutput, ChiseledBlocks.CUT_STONE_BRICKS, ChiseledBlocks.POLISHED_STONE_SLAB, Items.STONE, ChiseledBlocks.POLISHED_STONE);
+        cutBricksRecipes(recipeOutput, ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICKS, Items.POLISHED_ANDESITE_SLAB, Items.ANDESITE, Items.POLISHED_ANDESITE);
         //stairs
         stairRecipes(recipeOutput, ChiseledBlocks.POLISHED_STONE_STAIRS, ChiseledBlocks.POLISHED_STONE, Items.STONE, ChiseledBlocks.POLISHED_STONE);
         stonecuttingRecipes(recipeOutput, Items.STONE_BRICK_STAIRS, ChiseledBlocks.POLISHED_STONE);
         stairRecipes(recipeOutput, ChiseledBlocks.CUT_STONE_BRICK_STAIRS, ChiseledBlocks.CUT_STONE_BRICKS, Items.STONE, ChiseledBlocks.POLISHED_STONE, ChiseledBlocks.CUT_STONE_BRICKS);
         stairRecipes(recipeOutput, ChiseledBlocks.STONE_TILE_STAIRS, ChiseledBlocks.STONE_TILES, Items.STONE, ChiseledBlocks.POLISHED_STONE, Items.STONE_BRICKS, ChiseledBlocks.STONE_TILES);
+        stairRecipes(recipeOutput, ChiseledBlocks.POLISHED_ANDESITE_BRICK_STAIRS, ChiseledBlocks.POLISHED_ANDESITE_BRICKS, Items.ANDESITE, Items.POLISHED_ANDESITE, ChiseledBlocks.POLISHED_ANDESITE_BRICKS);
+        stairRecipes(recipeOutput, ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICK_STAIRS, ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICKS, Items.ANDESITE, Items.POLISHED_ANDESITE, ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICKS);
+        stairRecipes(recipeOutput, ChiseledBlocks.POLISHED_ANDESITE_TILE_STAIRS, ChiseledBlocks.POLISHED_ANDESITE_TILES, Items.ANDESITE, Items.POLISHED_ANDESITE, ChiseledBlocks.POLISHED_ANDESITE_BRICKS, ChiseledBlocks.POLISHED_ANDESITE_TILES);
         //slab
         slabRecipes(recipeOutput, ChiseledBlocks.POLISHED_STONE_SLAB, ChiseledBlocks.POLISHED_STONE, Items.STONE, ChiseledBlocks.POLISHED_STONE);
         stonecuttingRecipes(2, recipeOutput, Items.STONE_BRICK_SLAB, ChiseledBlocks.POLISHED_STONE);
         slabRecipes(recipeOutput, ChiseledBlocks.CUT_STONE_BRICK_SLAB, ChiseledBlocks.CUT_STONE_BRICKS, Items.STONE, ChiseledBlocks.POLISHED_STONE, ChiseledBlocks.CUT_STONE_BRICKS);
         slabRecipes(recipeOutput, ChiseledBlocks.STONE_TILE_SLAB, ChiseledBlocks.STONE_TILES, Items.STONE, ChiseledBlocks.POLISHED_STONE, Items.STONE_BRICKS, ChiseledBlocks.STONE_TILES);
+        slabRecipes(recipeOutput, ChiseledBlocks.POLISHED_ANDESITE_BRICK_SLAB, ChiseledBlocks.POLISHED_ANDESITE_BRICKS, Items.ANDESITE, Items.POLISHED_ANDESITE, ChiseledBlocks.POLISHED_ANDESITE_BRICKS);
+        slabRecipes(recipeOutput, ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICK_SLAB, ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICKS, Items.ANDESITE, Items.POLISHED_ANDESITE, ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICKS);
+        slabRecipes(recipeOutput, ChiseledBlocks.POLISHED_ANDESITE_TILE_SLAB, ChiseledBlocks.POLISHED_ANDESITE_TILES, Items.ANDESITE, Items.POLISHED_ANDESITE, ChiseledBlocks.POLISHED_ANDESITE_BRICKS, ChiseledBlocks.POLISHED_ANDESITE_TILES);
         //wall
         wallRecipes(recipeOutput, ChiseledBlocks.POLISHED_STONE_WALL, ChiseledBlocks.POLISHED_STONE, Items.STONE, ChiseledBlocks.POLISHED_STONE);
         stonecuttingRecipes(recipeOutput, Items.STONE_BRICK_WALL, ChiseledBlocks.POLISHED_STONE);
         wallRecipes(recipeOutput, ChiseledBlocks.STONE_TILE_WALL, ChiseledBlocks.STONE_TILES, Items.STONE, ChiseledBlocks.POLISHED_STONE, Items.STONE_BRICKS, ChiseledBlocks.STONE_TILES);
+        wallRecipes(recipeOutput, ChiseledBlocks.POLISHED_ANDESITE_BRICK_WALL, ChiseledBlocks.POLISHED_ANDESITE_BRICKS, Items.ANDESITE, Items.POLISHED_ANDESITE, ChiseledBlocks.POLISHED_ANDESITE_BRICKS);
+        wallRecipes(recipeOutput, ChiseledBlocks.POLISHED_ANDESITE_TILE_WALL, ChiseledBlocks.POLISHED_ANDESITE_TILES, Items.ANDESITE, Items.POLISHED_ANDESITE, ChiseledBlocks.POLISHED_ANDESITE_BRICKS, ChiseledBlocks.POLISHED_ANDESITE_TILES);
         //cracked bricks
         crackingRecipe(recipeOutput, ChiseledBlocks.CUT_STONE_BRICKS, ChiseledBlocks.CRACKED_CUT_STONE_BRICKS);
         crackingRecipe(recipeOutput, ChiseledBlocks.STONE_TILES, ChiseledBlocks.CRACKED_STONE_TILES);

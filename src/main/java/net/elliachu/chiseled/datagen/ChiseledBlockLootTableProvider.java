@@ -20,12 +20,18 @@ public class ChiseledBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ChiseledBlocks.POLISHED_STONE.get());
         dropSelf(ChiseledBlocks.STONE_TILES.get());
         dropSelf(ChiseledBlocks.POLISHED_GRANITE_BRICKS.get());
+        dropSelf(ChiseledBlocks.POLISHED_ANDESITE_BRICKS.get());
+        dropSelf(ChiseledBlocks.POLISHED_ANDESITE_TILES.get());
         //cut bricks
         dropSelf(ChiseledBlocks.CUT_STONE_BRICKS.get());
+        dropSelf(ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICKS.get());
         //stairs
         dropSelf(ChiseledBlocks.POLISHED_STONE_STAIRS.get());
         dropSelf(ChiseledBlocks.CUT_STONE_BRICK_STAIRS.get());
         dropSelf(ChiseledBlocks.STONE_TILE_STAIRS.get());
+        dropSelf(ChiseledBlocks.POLISHED_ANDESITE_BRICK_STAIRS.get());
+        dropSelf(ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICK_STAIRS.get());
+        dropSelf(ChiseledBlocks.POLISHED_ANDESITE_TILE_STAIRS.get());
         //slabs
         add(ChiseledBlocks.POLISHED_STONE_SLAB.get(),
                 block -> createSlabItemTable(ChiseledBlocks.POLISHED_STONE_SLAB.get()));
@@ -33,9 +39,17 @@ public class ChiseledBlockLootTableProvider extends BlockLootSubProvider {
                 block -> createSlabItemTable(ChiseledBlocks.CUT_STONE_BRICK_SLAB.get()));
         add(ChiseledBlocks.STONE_TILE_SLAB.get(),
                 block -> createSlabItemTable(ChiseledBlocks.STONE_TILE_SLAB.get()));
+        add(ChiseledBlocks.POLISHED_ANDESITE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(ChiseledBlocks.POLISHED_ANDESITE_BRICK_SLAB.get()));
+        add(ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICK_SLAB.get(),
+                block -> createSlabItemTable(ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICK_SLAB.get()));
+        add(ChiseledBlocks.POLISHED_ANDESITE_TILE_SLAB.get(),
+                block -> createSlabItemTable(ChiseledBlocks.POLISHED_ANDESITE_TILE_SLAB.get()));
         //walls
         dropSelf(ChiseledBlocks.POLISHED_STONE_WALL.get());
         dropSelf(ChiseledBlocks.STONE_TILE_WALL.get());
+        dropSelf(ChiseledBlocks.POLISHED_ANDESITE_BRICK_WALL.get());
+        dropSelf(ChiseledBlocks.POLISHED_ANDESITE_TILE_WALL.get());
         //cracked bricks
         dropSelf(ChiseledBlocks.CRACKED_CUT_STONE_BRICKS.get());
         dropSelf(ChiseledBlocks.CRACKED_STONE_TILES.get());
@@ -53,6 +67,7 @@ public class ChiseledBlockLootTableProvider extends BlockLootSubProvider {
         //S I N G U L A R  S T O N E  W A L L
         dropSelf(ChiseledBlocks.STONE_WALL.get());
         dropSelf(ChiseledBlocks.POLISHED_GRANITE_WALL.get());
+        dropSelf(ChiseledBlocks.POLISHED_ANDESITE_WALL.get());
     }
 
     @Override

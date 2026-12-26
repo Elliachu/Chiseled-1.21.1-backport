@@ -1,7 +1,10 @@
 {
   "values": [
     "chiseled:polished_stone_wall",
+    "chiseled:polished_andesite_brick_wall",
+    "chiseled:polished_andesite_tile_wall",
     "chiseled:stone_wall",
-    "chiseled:polished_granite_wall"
+    "chiseled:polished_granite_wall",
+    "chiseled:polished_andesite_wall"
   ]
 }

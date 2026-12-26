@@ -20,19 +20,30 @@ public class ChiseledBlockStateProvider extends BlockStateProvider {
         blockWithItem(ChiseledBlocks.POLISHED_STONE);
         blockWithItem(ChiseledBlocks.STONE_TILES);
         blockWithItem(ChiseledBlocks.POLISHED_GRANITE_BRICKS);
+        blockWithItem(ChiseledBlocks.POLISHED_ANDESITE_BRICKS);
+        blockWithItem(ChiseledBlocks.POLISHED_ANDESITE_TILES);
         //cut bricks
         blockWithItem(ChiseledBlocks.CUT_STONE_BRICKS);
+        blockWithItem(ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICKS);
         //stairs
         stairsBlock(ChiseledBlocks.POLISHED_STONE_STAIRS, ChiseledBlocks.POLISHED_STONE);
         stairsBlock(ChiseledBlocks.CUT_STONE_BRICK_STAIRS, ChiseledBlocks.CUT_STONE_BRICKS);
         stairsBlock(ChiseledBlocks.STONE_TILE_STAIRS, ChiseledBlocks.STONE_TILES);
+        stairsBlock(ChiseledBlocks.POLISHED_ANDESITE_BRICK_STAIRS, ChiseledBlocks.POLISHED_ANDESITE_BRICKS);
+        stairsBlock(ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICK_STAIRS, ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICKS);
+        stairsBlock(ChiseledBlocks.POLISHED_ANDESITE_TILE_STAIRS, ChiseledBlocks.POLISHED_ANDESITE_TILES);
         //slabs
         slabBlock(ChiseledBlocks.POLISHED_STONE_SLAB, ChiseledBlocks.POLISHED_STONE);
         slabBlock(ChiseledBlocks.CUT_STONE_BRICK_SLAB, ChiseledBlocks.CUT_STONE_BRICKS);
         slabBlock(ChiseledBlocks.STONE_TILE_SLAB, ChiseledBlocks.STONE_TILES);
+        slabBlock(ChiseledBlocks.POLISHED_ANDESITE_BRICK_SLAB, ChiseledBlocks.POLISHED_ANDESITE_BRICKS);
+        slabBlock(ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICK_SLAB, ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICKS);
+        slabBlock(ChiseledBlocks.POLISHED_ANDESITE_TILE_SLAB, ChiseledBlocks.POLISHED_ANDESITE_TILES);
         //walls
         wallBlock(ChiseledBlocks.POLISHED_STONE_WALL.get(),blockTexture(ChiseledBlocks.POLISHED_STONE.get()));
         wallBlock(ChiseledBlocks.STONE_TILE_WALL.get(),blockTexture(ChiseledBlocks.STONE_TILES.get()));
+        wallBlock(ChiseledBlocks.POLISHED_ANDESITE_BRICK_WALL.get(),blockTexture(ChiseledBlocks.POLISHED_ANDESITE_BRICKS.get()));
+        wallBlock(ChiseledBlocks.POLISHED_ANDESITE_TILE_WALL.get(),blockTexture(ChiseledBlocks.POLISHED_ANDESITE_TILES.get()));
         //cracked bricks
         blockWithItem(ChiseledBlocks.CRACKED_CUT_STONE_BRICKS);
         blockWithItem(ChiseledBlocks.CRACKED_STONE_TILES);
@@ -48,6 +59,7 @@ public class ChiseledBlockStateProvider extends BlockStateProvider {
         //S I N G U L A R  S T O N E  W A L L
         wallBlock(ChiseledBlocks.STONE_WALL.get(),blockTexture(Blocks.STONE));
         wallBlock(ChiseledBlocks.POLISHED_GRANITE_WALL.get(),blockTexture(Blocks.POLISHED_GRANITE));
+        wallBlock(ChiseledBlocks.POLISHED_ANDESITE_WALL.get(),blockTexture(Blocks.POLISHED_ANDESITE));
     }
 
     private void blockWithItem(DeferredBlock<?> deferredBlock) {

@@ -21,10 +21,13 @@ public class ChiseledItemModelProvider extends ItemModelProvider {
         wallItem(ChiseledBlocks.POLISHED_STONE_WALL, ChiseledBlocks.POLISHED_STONE);
         wallItem(ChiseledBlocks.STONE_TILE_WALL, ChiseledBlocks.STONE_TILES);
         wallItem(ChiseledBlocks.MOSSY_STONE_TILE_WALL, ChiseledBlocks.MOSSY_STONE_TILES);
+        wallItem(ChiseledBlocks.POLISHED_ANDESITE_BRICK_WALL, ChiseledBlocks.POLISHED_ANDESITE_BRICKS);
+        wallItem(ChiseledBlocks.POLISHED_ANDESITE_TILE_WALL, ChiseledBlocks.POLISHED_ANDESITE_TILES);
 
         //S I N G U L A R  S T O N E  W A L L (vanilla walls)
         wallItem(ChiseledBlocks.STONE_WALL, "block/stone");
         wallItem(ChiseledBlocks.POLISHED_GRANITE_WALL, "block/polished_granite");
+        wallItem(ChiseledBlocks.POLISHED_ANDESITE_WALL, "block/polished_andesite");
     }
 
     public void wallItem(DeferredBlock<?> block, DeferredBlock<Block> baseBlock) {

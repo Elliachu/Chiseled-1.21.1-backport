@@ -45,6 +45,20 @@ public class ModCreativeModeTabs {
                         output.accept(ChiseledBlocks.MOSSY_STONE_TILE_WALL);
                         output.accept(ChiseledBlocks.POLISHED_GRANITE_WALL);
                         output.accept(ChiseledBlocks.POLISHED_GRANITE_BRICKS);
+
+                        //polished andesite
+                        output.accept(ChiseledBlocks.POLISHED_ANDESITE_WALL);
+                        output.accept(ChiseledBlocks.POLISHED_ANDESITE_BRICKS);
+                        output.accept(ChiseledBlocks.POLISHED_ANDESITE_BRICK_STAIRS);
+                        output.accept(ChiseledBlocks.POLISHED_ANDESITE_BRICK_SLAB);
+                        output.accept(ChiseledBlocks.POLISHED_ANDESITE_BRICK_WALL);
+                        output.accept(ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICKS);
+                        output.accept(ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICK_STAIRS);
+                        output.accept(ChiseledBlocks.CUT_POLISHED_ANDESITE_BRICK_SLAB);
+                        output.accept(ChiseledBlocks.POLISHED_ANDESITE_TILES);
+                        output.accept(ChiseledBlocks.POLISHED_ANDESITE_TILE_STAIRS);
+                        output.accept(ChiseledBlocks.POLISHED_ANDESITE_TILE_SLAB);
+                        output.accept(ChiseledBlocks.POLISHED_ANDESITE_TILE_WALL);
                     }).build());
 
 
